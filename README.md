@@ -21,12 +21,17 @@ When a new paper appears, its DOI is the source. This page only introduces the n
 
 ## 支援 / Support
 
-この活動と研究を続けるため、任意の支援を受け付けています。ご支援は、次の PayPal からできます。支援は任意です。研究の内容や、公開する範囲は、支援の有無で変わりません。
+支援の中心は、X のサブスクリプションです。日々の記録や、記事になる前の考えを、もう少し近くで読むための購読です。研究の正本ではありません。
 
-This work can continue without support. If you choose to give, use the PayPal link below. Support does not change the research, or what is published.
+The main way to support this work is an X subscription. It is for reading the day-to-day notes more closely. It is not the research canon.
+
+- 購読する / Subscribe: https://x.com/tatsu97910/creator-subscriptions/subscribe
+
+一度きりの支援は、PayPal でも受け付けています。どちらも任意です。研究の内容や、公開する範囲は、支援の有無で変わりません。
+
+A one-time gift can also be sent through PayPal. Both are optional. Support does not change the research, or what is published.
 
 - CMA支援金（PayPal）: https://www.paypal.com/ncp/payment/AQSBMHKVYJ3LC
-- X サブスクリプション / X subscription: https://x.com/tatsu97910/creator-subscriptions/subscribe
 
 中村達希｜当事者研究者  
 Complex Multilayered Abuse (CMA) © 2026 Tatsuki Nakamura
